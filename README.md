@@ -1,7 +1,7 @@
 # PP-SPEC-055: Proof of Efficacy Mapping to NIST SP 800-53 Rev. 5 and COSAiS
 
 **Status:** DRAFT v0.1
-**Author:** Craig Ellrod / Nebulonium, Inc. / HACKERverse®
+**Author:** Craig Thomas Ellrod
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-055-NIST-SP-800-53-COSAiS-Mapping.md`](./PP-SPEC-055-NIST-SP-800-53-COSAiS-Mapping.md)

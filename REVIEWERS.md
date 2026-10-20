@@ -1,7 +1,7 @@
 # Review Disclosure
 
 Work: PP-SPEC-055: Proof of Efficacy Mapping to NIST SP 800-53 Rev. 5 and COSAiS
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
