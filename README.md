@@ -2,7 +2,7 @@
 
 **Status:** DRAFT v0.1
 **Author:** Craig Thomas Ellrod
-**License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
+**License:** Proof Protocol License 1.1; text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-055-NIST-SP-800-53-COSAiS-Mapping.md`](./PP-SPEC-055-NIST-SP-800-53-COSAiS-Mapping.md)
 
