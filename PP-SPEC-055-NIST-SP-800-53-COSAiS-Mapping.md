@@ -1,11 +1,14 @@
 # PP-SPEC-055: Proof of Efficacy Mapping to NIST SP 800-53 Rev. 5 and COSAiS
 
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
+
 | Field | Value |
 |---|---|
-| Status | DRAFT v0.1 |
+| Status | DRAFT v0.2 |
 | Author | Craig Thomas Ellrod |
 | Date | October 8, 2026 |
-| License | CC BY 4.0 (earlier releases Apache License 2.0) |
+| License | CC BY 4.0 |
 | Maps to | NIST SP 800-53 Rev. 5 (Release 5.2.0, August 27, 2025) and NIST SP 800-53 Control Overlays for Securing AI Systems (COSAiS, in development) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -118,7 +121,7 @@ NIST SP 800-53 Rev. 5 and COSAiS materials are NIST publications. NIST SP 800-53
 
 This specification references control family codes, control and enhancement identifier formats, overlay use-case names, and structural terms only. It does not reproduce control statements, discussion text, or overlay content.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and licensed under CC BY 4.0 (see LICENSE.md). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Where upstream material is copyrighted or access-controlled, contributors MUST NOT copy protected normative text into this repository merely to make the mapping self-contained. Reference identifiers and independently authored descriptions should be used where legally appropriate.
 
